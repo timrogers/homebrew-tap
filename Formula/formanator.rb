@@ -1,9 +1,9 @@
 class Formanator < Formula
   desc "Submit Forma <https://joinforma.com> benefit claims from the command line and Model Context Protocol (MCP) clients, with support for AI-powered receipt analysis with an LLM or Jev."
   homepage "https://github.com/timrogers/formanator"
-  version "5.5.0"
-  url 'https://github.com/timrogers/formanator/archive/refs/tags/v5.5.0.tar.gz'
-  sha256 '054a0275bec0ed163b316ce5784e445135816c2cfd2c0c5813ec79146fc5ceba'
+  version "5.5.1"
+  url 'https://github.com/timrogers/formanator/archive/refs/tags/v5.5.1.tar.gz'
+  sha256 '9671de51cd86e4484f0c2b8295a30ab574f388d1caf37ff47ae6d0fa7fd85143'
   license "MIT"
   head "https://github.com/timrogers/formanator.git", branch: "main"
 
